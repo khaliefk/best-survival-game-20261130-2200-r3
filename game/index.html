@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewreck: Saltmarsh Castaway</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a141c; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: sans-serif; }
+  #wrap { text-align: center; }
+  canvas { width: min(96vw, 960px); height: auto; image-rendering: auto; background: #1f5f74; border: 2px solid #274b63; box-shadow: 0 0 40px rgba(0,0,0,0.6); }
+  #help { color: #9fb8c8; font-size: 13px; margin-top: 10px; line-height: 1.6; }
+  #help b { color: #ffe9a8; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="help">
+    <b>WASD / arrows</b> move &nbsp;·&nbsp; <b>E</b> gather &nbsp;·&nbsp; <b>Space</b> swing &nbsp;·&nbsp; <b>Q</b> eat &nbsp;·&nbsp; <b>F</b> drink &nbsp;·&nbsp; <b>C</b> cook at fire &nbsp;·&nbsp; <b>1–6</b> craft &nbsp;·&nbsp; <b>P</b> pause
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
